@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Four Houses — social media management and digital growth built around strategy, creative, community, and analytics." />
-  <title>Digital Growth, Built With Intention</title>
+  <meta name="description" content="Four Houses — 30-day brand, content, and digital growth sprints built around strategy, creative, community, and analytics." />
+  <title>Four Houses — Digital Growth, Built With Intention</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -27,33 +28,32 @@
       </button>
 
       <div class="nav-menu">
-        <a href="#houses">Houses</a>
-        <a href="#work">Work</a>
+        <a href="#audit">2-Min Audit</a>
+        <a href="#offer">The Sprint</a>
+        <a href="#houses">Four Houses</a>
         <a href="#process">Process</a>
-        <a href="#audit">Audit</a>
-        <a href="#contact" class="nav-cta">Book a strategy call <span>↗</span></a>
+        <a href="#contact" class="nav-cta">Claim a Sprint Spot <span>↗</span></a>
       </div>
     </nav>
   </header>
 
   <main>
+    <!-- 1. HERO: Clear outcome + low-friction entry -->
     <section class="hero section">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Social media + digital growth studio</div>
-          <h1>Four pillars.<br><em>One</em> digital<br>growth engine.</h1>
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Accepting 2 brands for Q1 sprints</div>
+          <h1>Turn quiet<br>brands into<br><em>growth</em> engines.</h1>
           <p class="hero-lead">
-            We turn scattered social activity into a clear, measurable system for brands ready to be seen, remembered, and chosen.
+            We overhaul your positioning, visual identity, and social content system in 30 days—so your brand stops posting into the void and starts attracting inbound demand.
           </p>
           <div class="hero-actions">
-            <a href="#contact" class="button button-primary">Book a strategy call <span>↗</span></a>
-            <a href="#houses" class="text-link">Explore the four houses <span>↓</span></a>
+            <a href="#audit" class="button button-primary">Take the 2-min audit <span>↓</span></a>
+            <a href="#offer" class="text-link">See the 30-day sprint <span>↗</span></a>
           </div>
           <div class="hero-proof">
-            <div class="avatars" aria-hidden="true">
-              <span>F</span><span>R</span><span>A</span><span>+</span>
-            </div>
-            <p><strong>Built for ambitious brands.</strong><br>Strategy first. Growth always.</p>
+            <div class="proof-pill">04 PILLARS</div>
+            <p><strong>Strategy · Creative · Community · Analytics</strong><br>Fixed-scope sprints. No bloated agency retainers.</p>
           </div>
         </div>
 
@@ -72,24 +72,88 @@
           <div class="visual-cross cross-two"></div>
         </div>
       </div>
-      <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+      <div class="hero-scroll">SCROLL TO DIAGNOSE <span>↓</span></div>
     </section>
 
     <section class="marquee-section" aria-label="Four Houses capabilities">
       <div class="marquee-track">
-        <span>STRATEGY</span><b>✦</b><span>CONTENT</span><b>✦</b><span>COMMUNITY</span><b>✦</b><span>ANALYTICS</span><b>✦</b>
-        <span>STRATEGY</span><b>✦</b><span>CONTENT</span><b>✦</b><span>COMMUNITY</span><b>✦</b><span>ANALYTICS</span><b>✦</b>
+        <span>POSITIONING</span><b>✦</b><span>VISUAL SYSTEMS</span><b>✦</b><span>CONTENT ENGINES</span><b>✦</b><span>COMMUNITY GROWTH</span><b>✦</b>
+        <span>POSITIONING</span><b>✦</b><span>VISUAL SYSTEMS</span><b>✦</b><span>CONTENT ENGINES</span><b>✦</b><span>COMMUNITY GROWTH</span><b>✦</b>
       </div>
     </section>
 
+    <!-- 2. INTERACTIVE AUDIT (Moved right below Hero to capture engagement immediately) -->
+    <section class="section audit-section" id="audit">
+      <div class="container audit-wrap">
+        <div class="audit-copy reveal">
+          <div class="eyebrow">Step 01 · Free self-diagnosis</div>
+          <h2>Where is your<br>growth <em>leaking?</em></h2>
+          <p>Answer four quick questions to pinpoint which of the Four Houses is bottlenecking your brand right now—before you spend another dollar on content.</p>
+          <span class="audit-note">Takes 45 seconds · No email required.</span>
+        </div>
+
+        <div class="quiz-card reveal reveal-delay">
+          <div class="quiz-progress"><span id="quiz-progress"></span></div>
+          <div class="quiz-head"><span id="quiz-count">01 / 04</span><span>BRAND DIAGNOSTIC</span></div>
+          <div id="quiz-content"></div>
+          <div class="quiz-actions">
+            <button id="quiz-back" class="button button-ghost" type="button" disabled>← Back</button>
+            <button id="quiz-next" class="button button-primary" type="button">Next →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE FLAGSHIP OFFER (Replaces placeholder case studies with a concrete, buyable deliverable) -->
+    <section class="section offer-section" id="offer">
+      <div class="container">
+        <div class="section-heading split reveal">
+          <div>
+            <div class="eyebrow">The flagship offer</div>
+            <h2>The 30-Day<br><em>Growth Sprint.</em></h2>
+          </div>
+          <p>Instead of locking you into a 6-month retainer before proving ourselves, we build your entire social growth foundation in 30 days.</p>
+        </div>
+
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <span class="offer-step">WEEK 01</span>
+            <h3>Positioning & Profile Overhaul</h3>
+            <p>We sharpen your brand angle, rewrite your bios and pinned assets, and establish clear content pillars so visitors understand your value in 3 seconds.</p>
+          </article>
+
+          <article class="offer-card reveal reveal-delay">
+            <span class="offer-step">WEEK 02–03</span>
+            <h3>Visual Identity & 15 Core Assets</h3>
+            <p>We design a cohesive visual template kit and produce 15 high-conviction posts, threads, or short-form concepts tailored to convert your exact audience.</p>
+          </article>
+
+          <article class="offer-card reveal reveal-delay-2">
+            <span class="offer-step">WEEK 04</span>
+            <h3>Launch Playbook & KPI Setup</h3>
+            <p>We deploy your rollout schedule, set up clean engagement routines, and hand you a repeatable 90-day roadmap—run it in-house or keep us on to scale.</p>
+          </article>
+        </div>
+
+        <div class="offer-banner reveal">
+          <div>
+            <span class="eyebrow">Not ready for a full sprint?</span>
+            <h3>Request a free 3-point teardown of your current page.</h3>
+          </div>
+          <a href="#contact" class="button button-primary button-large">Get my teardown <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE FOUR HOUSES SYSTEM -->
     <section class="section houses-section" id="houses">
       <div class="container">
         <div class="section-heading split reveal">
           <div>
-            <div class="eyebrow">The Four Houses</div>
-            <h2>Everything your<br><em>growth</em> needs.</h2>
+            <div class="eyebrow">The Operating System</div>
+            <h2>Four disciplines.<br><em>One</em> engine.</h2>
           </div>
-          <p>Four disciplines. One connected system. Click a house to see how we turn attention into meaningful momentum.</p>
+          <p>Every sprint and ongoing partnership runs on four connected pillars. Click any house to inspect what goes under the hood.</p>
         </div>
 
         <div class="houses-layout">
@@ -148,124 +212,36 @@
       </div>
     </section>
 
-    <section class="section work-section" id="work">
-      <div class="container">
-        <div class="section-heading split reveal">
-          <div>
-            <div class="eyebrow">Selected work</div>
-            <h2>Proof over<br><em>promises.</em></h2>
-          </div>
-          <p>P case studies below are designed to show the intended layout.  Real client stories, metrics, and visuals.</p>
-        </div>
-
-        <div class="case-grid">
-          <article class="case-card case-large reveal">
-            <div class="case-image case-image-one">
-              <span class="case-label">CASE STUDY / 01</span>
-              <div class="mock-dashboard">
-                <div class="dash-line"></div><div class="dash-line short"></div>
-                <div class="dash-chart"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <strong>+312%</strong><small>ENGAGEMENT</small>
-              </div>
-            </div>
-            <div class="case-meta">
-              <div><span>Apexlyra </span><h3>From inconsistent posting to a repeatable content engine.</h3></div>
-              <div class="case-stat"><strong>+312%</strong><small>Engagement</small></div>
-            </div>
-          </article>
-
-          <article class="case-card reveal reveal-delay">
-            <div class="case-image case-image-two">
-              <span class="case-label">CASE STUDY / 02</span>
-              <div class="phone-mock">
-                <div class="phone-top"></div>
-                <div class="phone-content"><b>THE<br>NEW<br>DROP</b><span>↗</span></div>
-              </div>
-            </div>
-            <div class="case-meta">
-              <div><span> Vixeni</span><h3>A launch campaign built to create demand.</h3></div>
-              <div class="case-stat"><strong>2.8×</strong><small>Reach</small></div>
-            </div>
-          </article>
-
-          <article class="case-card reveal">
-            <div class="case-image case-image-three">
-              <span class="case-label">CASE STUDY / 03</span>
-              <div class="quote-mark">“</div>
-              <p>People don't just want to follow brands. They want a reason to belong.</p>
-            </div>
-            <div class="case-meta">
-              <div><span> Fourhouses </span><h3>Yeah we are a work in progress. This one worked by turning passive followers into an active community.</h3></div>
-              <div class="case-stat"><strong>+88%</strong><small>Replies</small></div>
-            </div>
-          </article>
-        </div>
-
-        <div class="center-link"><a href="#contact" class="text-link">Start a project <span>↗</span></a></div>
-      </div>
-    </section>
-
+    <!-- 5. HOW WE WORK -->
     <section class="section process-section" id="process">
       <div class="container">
         <div class="section-heading reveal">
-          <div class="eyebrow">Our process</div>
+          <div class="eyebrow">How we work</div>
           <h2>Simple enough to<br><em>move fast.</em></h2>
         </div>
 
         <div class="process-grid">
-          <div class="process-item reveal"><span>01</span><h3>Diagnose</h3><p>We audit the current picture: brand, audience, content, channels, competitors, and performance.</p></div>
-          <div class="process-item reveal reveal-delay"><span>02</span><h3>Design</h3><p>We build the strategy, creative system, content engine, and measurement framework around your goals.</p></div>
-          <div class="process-item reveal reveal-delay-2"><span>03</span><h3>Deploy</h3><p>We publish, engage, test, learn, and continuously improve the system instead of guessing.</p></div>
-          <div class="process-item reveal"><span>04</span><h3>Scale</h3><p>Once the signals are clear, we double down on what works and create the next growth loop.</p></div>
+          <div class="process-item reveal"><span>01</span><h3>Diagnose</h3><p>We audit your current brand, audience, visuals, and competitors to spot the fastest leverage points.</p></div>
+          <div class="process-item reveal reveal-delay"><span>02</span><h3>Design</h3><p>We build your messaging framework, visual identity system, and content engine around clear goals.</p></div>
+          <div class="process-item reveal reveal-delay-2"><span>03</span><h3>Deploy</h3><p>We ship assets, optimize profiles, and launch consistent engagement loops instead of random posts.</p></div>
+          <div class="process-item reveal"><span>04</span><h3>Scale</h3><p>Once the signals are clear, we double down on winning formats to compound inbound momentum.</p></div>
         </div>
       </div>
     </section>
 
-    <section class="section audit-section" id="audit">
-      <div class="container audit-wrap">
-        <div class="audit-copy reveal">
-          <div class="eyebrow">2-minute digital audit</div>
-          <h2>Which house<br>needs your <em>attention?</em></h2>
-          <p>Answer four quick questions. We'll point you toward the area that may deserve the most attention first.</p>
-          <span class="audit-note">No email required.  First assessment.</span>
-        </div>
-
-        <div class="quiz-card reveal reveal-delay">
-          <div class="quiz-progress"><span id="quiz-progress"></span></div>
-          <div class="quiz-head"><span id="quiz-count">01 / 04</span><span>YOUR AUDIT</span></div>
-          <div id="quiz-content"></div>
-          <div class="quiz-actions">
-            <button id="quiz-back" class="button button-ghost" type="button" disabled>← Back</button>
-            <button id="quiz-next" class="button button-primary" type="button">Next →</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section testimonial-section">
-      <div class="container">
-        <div class="testimonial-card reveal">
-          <div class="quote-icon">“</div>
-          <blockquote>Four Houses helped us stop treating social as a list of posts and start treating it like a growth channel.</blockquote>
-          <div class="testimonial-person">
-            <div class="person-avatar">JD</div>
-            <div><strong>Johnmark</strong><span>Founder, First user </span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <!-- 6. DIRECT CONTACT -->
     <section class="section contact-section" id="contact">
       <div class="container contact-wrap reveal">
         <div>
-          <div class="eyebrow">Ready when you are</div>
-          <h2>Let's build your<br><em>next house.</em></h2>
+          <div class="eyebrow">2 Sprint Spots Open</div>
+          <h2>Let's build your<br><em>growth engine.</em></h2>
         </div>
         <div class="contact-side">
-          <p>Tell us where you are, where you want to go, and what currently feels stuck. We'll bring the right people into the room.</p>
-          <a class="button button-primary button-large" href="mailto:hello@fourhouses.casa">hello@fourhouses.casa <span>↗</span></a>
-          <span class="contact-note">X @ .</span>
-          <a class="button button-primary button-large" href="x.com/fourhouses0000"></a>
+          <p>Send over your website or social handle and what currently feels stuck. We'll reply within 24 hours with a custom 3-point teardown—no pressure, no hard sell.</p>
+          <div class="contact-buttons">
+            <a class="button button-primary button-large" href="mailto:hello@fourhouses.casa?subject=30-Day%20Growth%20Sprint%20Inquiry">hello@fourhouses.casa <span>↗</span></a>
+            <a class="button button-ghost button-large" href="https://x.com/fourhouses0000" target="_blank" rel="noopener noreferrer">DM on X (@fourhouses0000) <span>↗</span></a>
+          </div>
         </div>
       </div>
     </section>
