@@ -1,0 +1,13 @@
+<main class="wrap block split formpage" id="main"><div><p class="label">Your order</p><h1 id="offer-title">Custom landing page</h1>
+<div id="page-summary"><p class="lead">$249 USD total. Pay $124.50 today and $124.50 after you approve your preview.</p><ul class="checks"><li>Copy, design, code and one lead integration</li><li>Preview within five business days of a confirmed brief and deposit</li><li>One round of changes and deployment</li><li>Brand &amp; Growth Audit included with your deposit</li></ul><p>Domain, hosting and external subscriptions are separate. We’ll confirm your brief by email.</p></div>
+<div id="audit-summary" hidden><p class="lead">$100 USD, paid once. Download your printable PDF and Notion import after payment verification.</p><p>This is a self-guided product. Already ordering a landing page? It includes this audit at no extra cost.</p></div>
+<a class="link" href="/contact">Ask a question first</a></div>
+<section class="panel"><h2 id="order-heading">Project brief</h2>
+<form id="order" method="post" action="/api/checkout">@@include(identity)
+<div id="brief"><label>Website or social handle (optional)<input name="profile" maxlength="200"></label>
+<label>What do you sell, to whom, and what should visitors do?<textarea name="message" minlength="10" maxlength="1600" rows="4" required></textarea></label></div>
+<p class="fine"><span id="email-note">We’ll send your order link to this email.</span> <a href="/privacy" target="_blank" rel="noopener">Privacy notice</a></p>
+<label class="consent"><input type="checkbox" name="terms" required> <span>I accept the <a href="/terms" target="_blank" rel="noopener">terms</a> and <a href="/refunds" target="_blank" rel="noopener">refund policy</a> and request immediate digital delivery once paid.</span></label>
+<p class="fine" id="availability" role="status">Checking payment availability…</p>
+<button class="btn" type="submit" disabled>Checking checkout…</button>
+<noscript>Enable JavaScript for secure checkout or <a href="/contact">contact us</a>.</noscript></form><div class="status" tabindex="-1" role="status"></div></section></main>

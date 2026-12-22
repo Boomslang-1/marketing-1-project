@@ -1,0 +1,78 @@
+{
+  "/": [
+    "index",
+    "Landing pages for consultants · Four Houses",
+    "A custom landing page for $249. Get copy, design, development, lead capture and a Brand & Growth Audit, with a first preview in five business days."
+  ],
+  "/quiz": [
+    "quiz",
+    "Free brand diagnostic · Four Houses",
+    "Review your strategy, creative, community and analytics in four questions. Get a practical next step without sharing your email."
+  ],
+  "/audit": [
+    "audit",
+    "Brand & Growth Audit · Four Houses",
+    "Preview the $100 self-guided audit. Score your brand, improve your profile and plan 30 days of changes. Included with every $249 landing page."
+  ],
+  "/sprint": [
+    "sprint",
+    "30-Day Growth Sprint · Four Houses",
+    "Work with Four Houses on positioning, social profiles, 15 content assets, measurement and a 90-day roadmap."
+  ],
+  "/contact": [
+    "contact",
+    "Get in touch · Four Houses",
+    "Ask about a landing page, request a three-point review of your existing page or discuss a growth sprint."
+  ],
+  "/start": [
+    "start",
+    "Start a project · Four Houses",
+    "Share your brief and review your order before using Paystack.",
+    "private"
+  ],
+  "/receipt": [
+    "receipt",
+    "Your order · Four Houses",
+    "View your order and retrieve your audit files.",
+    "private"
+  ],
+  "/privacy": [
+    "privacy",
+    "Privacy notice · Four Houses",
+    "How Four Houses handles your information, enquiries and orders."
+  ],
+  "/terms": [
+    "terms",
+    "Service and purchase terms · Four Houses",
+    "Review turnaround, scope, approval, payment, licensing and handover terms."
+  ],
+  "/refunds": [
+    "refunds",
+    "Refunds and cancellations · Four Houses",
+    "How to request a refund, resolve delivery problems or cancel work."
+  ],
+  "/work/leadership": [
+    "leadership",
+    "Ada Cole · Leadership coaching concept",
+    "Explore a leadership coaching landing page concept by Four Houses.",
+    "demo"
+  ],
+  "/work/operations": [
+    "operations",
+    "Fieldwork · Operations consulting concept",
+    "Explore an operations consulting landing page concept by Four Houses.",
+    "demo"
+  ],
+  "/work/career": [
+    "career",
+    "Next Role · Career coaching concept",
+    "Explore a career consulting landing page concept by Four Houses.",
+    "demo"
+  ],
+  "/404": [
+    "404",
+    "Page unavailable · Four Houses",
+    "Find your way back to Four Houses.",
+    "private"
+  ]
+}

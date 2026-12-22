@@ -1,0 +1,26 @@
+name = "four-houses"
+main = "dist/server/index.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+SITE_URL = "https://four-houses.your-subdomain.workers.dev"
+PUBLIC_SITE = "no"
+CHECKOUT_MODE = "off"
+EMAIL_FROM = "orders@send.fourhouses.casa"
+OWNER_EMAIL = "hello@fourhouses.casa"
+ALLOW_LEGACY_WEBHOOK = "no"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "four-houses"
+database_id = "D1_DATABASE_UUID"
+migrations_dir = "drizzle"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "four-houses-private"
+
+[triggers]
+crons = ["*/10 * * * *"]
