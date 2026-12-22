@@ -204,3 +204,4 @@ legend{font-size:1.55rem;line-height:1.15;font-weight:700;letter-spacing:-.03em;
 @media(max-width:23rem){.intro h1{font-size:12.45vw}.intro .label{font-size:.75rem}.caption{flex-wrap:wrap;gap:0}.btn{padding-inline:1.2rem}.demo .bar b{font-size:1.4rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 @media print{.mast,footer,.actions,.skip,.btn,.closing{display:none}.split{display:block}.panel{box-shadow:none;padding:1rem}.block{padding:1rem 0}body{background:white}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
